@@ -1,0 +1,10 @@
+langchain
+langchain-groq
+langchain-community
+langchain-huggingface
+faiss-cpu
+pdfplumber
+streamlit
+python-dotenv
+groq
+sentence-transformers
